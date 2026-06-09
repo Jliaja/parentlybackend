@@ -7,7 +7,7 @@ use App\Http\Controllers\PaymentController;
 use App\Http\Controllers\BookingController;
 
 // ===================================================
-// 1. JALUR UMUM (Bisa Diakses Browser Sebelum Login)//
+// 1. JALUR UMUM (Bisa Diakses Browser Sebelum Login)
 // ===================================================
 
 Route::get('/', function () {
